@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lokasi FMIKOM</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      /* === Style dasar === */
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        color: white;
+        overflow-x: hidden;
+        background: url("assets/img/bg.jpg") no-repeat center center fixed;
+        background-size: cover;
+      }
+
+      /* Header kecil & elegan */
+      header {
+        background-color: rgba(40, 110, 110, 0.8);
+        color: white;
+        padding: 8px 0;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        position: relative;
+        z-index: 2;
+        backdrop-filter: blur(6px);
+      }
+
+      header h1 {
+        font-size: 1.7rem;
+        font-weight: 700;
+        margin: 0;
+        letter-spacing: 1px;
+      }
+
+      /* === Animasi ikon lokasi (bernafas) === */
+      header i {
+        color: #ff6b6b;
+        animation: pulse 2.5s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+          opacity: 0.9;
+        }
+        50% {
+          transform: scale(1.2);
+          opacity: 1;
+          color: #ff8787;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 0.9;
+        }
+      }
+
+      /* === Konten utama === */
+      main {
+        text-align: center;
+        padding: 40px 10px 80px;
+        position: relative;
+        z-index: 1;
+      }
+
+      main h2 {
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+        animation: fadeInDown 2s ease;
+      }
+
+      @keyframes fadeInDown {
+        0% {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        animation: fadeIn 2s ease;
+      }
+
+      iframe {
+        width: 90%;
+        max-width: 900px;
+        height: 500px;
+        border: 0;
+        border-radius: 15px;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+        z-index: 1;
+        position: relative;
+        animation: fadeIn 2.5s ease;
+      }
+
+      /* === Tombol Kembali === */
+      .btn-back {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 10px 20px;
+        background: rgba(255, 255, 255, 0.9);
+        color: #2b6e6e;
+        border-radius: 30px;
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+        animation: fadeInUp 2s ease;
+      }
+
+      .btn-back:hover {
+        background: #2b6e6e;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      footer {
+        text-align: center;
+        padding: 12px;
+        background: rgba(40, 110, 110, 0.85);
+        color: white;
+        font-size: 0.9rem;
+        backdrop-filter: blur(5px);
+      }
+
+      /* === Animasi aurora lembut === */
+      .aurora-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(
+            circle at 30% 50%,
+            rgba(0, 255, 255, 0.15),
+            transparent 70%
+          ),
+          radial-gradient(
+            circle at 70% 60%,
+            rgba(255, 100, 255, 0.15),
+            transparent 70%
+          ),
+          radial-gradient(
+            circle at 50% 90%,
+            rgba(120, 255, 180, 0.1),
+            transparent 70%
+          );
+        animation: auroraMove 40s ease-in-out infinite alternate;
+        z-index: 0;
+      }
+
+      @keyframes auroraMove {
+        0% {
+          background-position: 0% 50%;
+        }
+        100% {
+          background-position: 100% 50%;
+        }
+      }
+
+      /* === Bintang kelap-kelip === */
+      .star {
+        position: fixed;
+        background: white;
+        border-radius: 50%;
+        opacity: 0;
+        animation: twinkle 3s infinite ease-in-out;
+        z-index: 0;
+      }
+
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.1;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="aurora-bg"></div>
+
+    <header>
+      <h1>
+        <i class="fa-solid fa-location-dot"></i> Lokasi FMIKOM Unugha Cilacap
+      </h1>
+    </header>
+
+    <main>
+      <h2>📍 Kampus FMIKOM Unugha Cilacap</h2>
+      <p>
+        Temukan lokasi FMIKOM Unugha Cilacap secara langsung di peta berikut:
+      </p>
+
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.5364960893785!2d109.11083547431973!3d-7.625303675399195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e656bebb486d297%3A0x9acd9d808c1dda09!2sUniversitas%20Nahdlatul%20Ulama%20Al%20Ghazali!5e0!3m2!1sid!2sid!4v1760413551536!5m2!1sid!2sid"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+
+      <!-- Tombol kembali ke beranda -->
+      <br />
+      <a href="index.html" class="btn-back"
+        ><i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda</a
+      >
+    </main>
+
+    <footer>&copy; FMIKOM - Fakultas Matematika dan Ilmu Komputer</footer>
+
+    <script>
+      // 🌟 Bintang kelap-kelip acak
+      const numStars = 60;
+      for (let i = 0; i < numStars; i++) {
+        const star = document.createElement("div");
+        star.classList.add("star");
+        const size = Math.random() * 3 + 1;
+        star.style.width = `${size}px`;
+        star.style.height = `${size}px`;
+        star.style.top = `${Math.random() * 100}%`;
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.animationDelay = `${Math.random() * 5}s`;
+        document.body.appendChild(star);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FMikom - Beranda</title>
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      /* Efek mengetik dan menghapus pelan tanpa kursor */
+      .typing {
+        display: inline-block;
+        color: #000; /* warna teks hitam */
+        font-weight: 600;
+        white-space: nowrap;
+        overflow: hidden;
+        animation: typing 14s steps(40, end) infinite;
+      }
+
+      @keyframes typing {
+        0% {
+          width: 0;
+          opacity: 1;
+        }
+        30% {
+          width: 100%;
+          opacity: 1;
+        }
+        50% {
+          width: 100%;
+          opacity: 1;
+        }
+        80% {
+          width: 0;
+          opacity: 0.9;
+        }
+        100% {
+          width: 0;
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="site-root home-page">
+    <!-- 🌌 Background bintang -->
+    <div class="starfield"></div>
+
+    <header class="site-header">
+      <div class="container">
+        <h1>Fakultas Matematika dan Ilmu Komputer (FMIKOM)</h1>
+        <nav>
+          <a href="index.html">
+            <i class="fa-solid fa-building-columns"></i> Beranda
+          </a>
+          <a href="mahasiswa.html">
+            <i class="fa-solid fa-user-graduate"></i> Mahasiswa
+          </a>
+          <a href="map.html">
+            <i class="fa-solid fa-map-location-dot"></i> Lokasi
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="hero">
+        <div class="welcome-box">
+          <img
+            src="assets/img/logo-fmikom.png"
+            alt="Logo FMikom"
+            class="prodi-logo bounce glow"
+          />
+          <h2 class="typing">Selamat Datang di FMIKOM</h2>
+
+          <p class="fade-text delay-2">
+            Fakultas Matematika dan Ilmu Komputer - Merancang masa depan
+            berbasis ilmu dan teknologi.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="prodi-card fade-text delay-3">
+            <div class="float-wrapper">
+              <img
+                src="assets/img/logo-si.png"
+                alt="Logo Sistem Informasi"
+                class="prodi-logo bounce glow"
+              />
+              <h3 class="fade-text delay-4">Sistem Informasi</h3>
+              <p class="fade-text delay-5">
+                Program Studi Sistem Informasi - menyiapkan ahli pengelolaan
+                informasi dan sistem informasi bisnis.
+              </p>
+            </div>
+          </article>
+
+          <article class="prodi-card fade-text delay-6">
+            <div class="float-wrapper">
+              <img
+                src="assets/img/logo-if.png"
+                alt="Logo Informatika"
+                class="prodi-logo bounce glow"
+              />
+              <h3 class="fade-text delay-7">Informatika</h3>
+              <p class="fade-text delay-8">
+                Program Studi Informatika - fokus pada pengembangan perangkat
+                lunak dan penelitian komputer.
+              </p>
+            </div>
+          </article>
+
+          <article class="prodi-card fade-text delay-9">
+            <div class="float-wrapper">
+              <img
+                src="assets/img/logo-mtk.jpg"
+                alt="Logo Matematika"
+                class="prodi-logo bounce glow"
+              />
+              <h3 class="fade-text delay-10">Matematika</h3>
+              <p class="fade-text delay-11">
+                Program Studi Matematika - penguatan teori dan aplikasi
+                matematika.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        &copy; FMIKOM - Fakultas Matematika dan Ilmu Komputer
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+
+    <!-- 🌠 Script bintang kelap-kelip -->
+    <script>
+      const starContainer = document.querySelector(".starfield");
+
+      const starCount = 100; // jumlah bintang
+      for (let i = 0; i < starCount; i++) {
+        const star = document.createElement("div");
+        star.classList.add("star");
+        const size = Math.random() * 3 + 1;
+        star.style.width = `${size}px`;
+        star.style.height = `${size}px`;
+        star.style.top = `${Math.random() * 100}%`;
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.animationDuration = `${Math.random() * 3 + 2}s`;
+        star.style.animationDelay = `${Math.random() * 5}s`;
+        starContainer.appendChild(star);
+      }
+    </script>
+  </body>
+</html>
